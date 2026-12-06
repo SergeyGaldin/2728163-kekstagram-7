@@ -122,4 +122,4 @@ const createPhotos = () => {
   return generatedPhotos;
 };
 
-const photos = createPhotos();
+createPhotos();
