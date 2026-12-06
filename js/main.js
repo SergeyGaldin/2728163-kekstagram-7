@@ -123,5 +123,3 @@ const createPhotos = () => {
 };
 
 const photos = createPhotos();
-
-console.log(photos);
